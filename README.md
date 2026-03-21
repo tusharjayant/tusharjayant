@@ -1,4 +1,4 @@
-# <p align="center">Hey there! I'm Tushar Jayant 👋</p>
+# <p align="center">  Hey there! I'm Tushar 👋</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D1FF&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;Backend+Enthusiast;AIML+Student+@+MAIT;Building+ColdReach+AI" alt="Typing SVG" />
